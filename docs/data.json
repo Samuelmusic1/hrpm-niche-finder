@@ -1,0 +1,176 @@
+{
+  "generated_at": "2026-12-15T11:28:32.964000+00:00",
+  "last_run_quota_used": 8016,
+  "total_channels": 2,
+  "channels": [
+    {
+      "channel_id": "UC3SbiyQ4u0dqBsvgfOApg3w",
+      "title": "America Engineered",
+      "handle": "@americaengineered1",
+      "country": "US",
+      "subscribers": 1360,
+      "video_count": 9,
+      "total_views": 1258,
+      "oldest_upload": "2026-11-30T15:05:13Z",
+      "oldest_upload_days": 14,
+      "newest_upload": "2026-12-12T04:31:49Z",
+      "avg_duration_sec": 1705,
+      "long_video_count": 9,
+      "shorts_count": 0,
+      "avg_views": 144,
+      "max_views": 440,
+      "outlier_score": 3.06,
+      "views_per_sub": 0.93,
+      "views_per_day": 89.9,
+      "est_rpm": 16.2,
+      "rpm_category": "Industrial, Energy & Logistics",
+      "is_faceless": "unverified",
+      "sub_niche": "Industrial, Energy & Logistics",
+      "saturation_risk": "low",
+      "ai_summary": "",
+      "seed_query": "power grid transformer shortage data center",
+      "thumbnail": "https://yt3.ggpht.com/VWuNEqGcLWLgkvf1UtFbm9stwcFYFieRjM_kbOpvK_cS-SAScfG7nux9r9V4tzPw0QCgcMJqvw=s88-c-k-c0x00ffffff-no-rj",
+      "first_discovered": "2026-12-15T11:26:56.831590+00:00",
+      "last_updated": "2026-12-15T11:26:56.831590+00:00",
+      "videos": [
+        {
+          "id": "mRDL8z0q59k",
+          "title": "Robotaxis: 7 Claims, Checked Against the Data",
+          "published_at": "2026-12-12T04:31:49Z",
+          "duration_sec": 1115,
+          "views": 119
+        },
+        {
+          "id": "2nrouVWas64",
+          "title": "The Box in El Dorado: Inside the FAA's Nationwide Ground Stop",
+          "published_at": "2026-12-11T00:24:13Z",
+          "duration_sec": 1811,
+          "views": 17
+        },
+        {
+          "id": "RiWUei6vN_I",
+          "title": "24 Hours Inside America's Power Grid",
+          "published_at": "2026-12-09T15:13:50Z",
+          "duration_sec": 1811,
+          "views": 299
+        },
+        {
+          "id": "bv4aYGnRRXs",
+          "title": "America Is Running Out of Copper. And AI Wants All of It.",
+          "published_at": "2026-12-07T20:57:30Z",
+          "duration_sec": 1811,
+          "views": 142
+        },
+        {
+          "id": "9_CDGENMREQ",
+          "title": "America Can't Get Enough Gas Turbines. And AI Is Making It Worse.",
+          "published_at": "2026-12-05T01:26:38Z",
+          "duration_sec": 1811,
+          "views": 24
+        },
+        {
+          "id": "avuKiqr4UEM",
+          "title": "How GPS Actually Works, and Who Keeps It Running",
+          "published_at": "2026-12-03T23:59:05Z",
+          "duration_sec": 1811,
+          "views": 17
+        },
+        {
+          "id": "xpoJovzNdiY",
+          "title": "America Is Running Out of Transformers. Here's Why That's a Big Deal.",
+          "published_at": "2026-12-03T04:39:47Z",
+          "duration_sec": 1714,
+          "views": 139
+        },
+        {
+          "id": "rqEWQgosOv4",
+          "title": "America Is Bringing Dead Nuclear Plants Back to Life. Here's Why.",
+          "published_at": "2026-12-02T03:02:22Z",
+          "duration_sec": 1733,
+          "views": 440
+        },
+        {
+          "id": "Zw_m7zXPw9k",
+          "title": "Can a Startup Rebuild America's War Machine?",
+          "published_at": "2026-11-30T15:05:13Z",
+          "duration_sec": 1731,
+          "views": 105
+        }
+      ]
+    },
+    {
+      "channel_id": "UCUycPGIs0JvItIYLTADZDtA",
+      "title": "Driver Ledger",
+      "handle": "@driverledgerus",
+      "country": "GB",
+      "subscribers": 825,
+      "video_count": 6,
+      "total_views": 916,
+      "oldest_upload": "2026-11-15T20:00:31Z",
+      "oldest_upload_days": 29,
+      "newest_upload": "2026-11-27T20:00:23Z",
+      "avg_duration_sec": 524,
+      "long_video_count": 6,
+      "shorts_count": 0,
+      "avg_views": 152,
+      "max_views": 286,
+      "outlier_score": 1.88,
+      "views_per_sub": 1.11,
+      "views_per_day": 31.6,
+      "est_rpm": 15.5,
+      "rpm_category": "Tax, IRS & SBA Debt",
+      "is_faceless": "unverified",
+      "sub_niche": "Tax, IRS & SBA Debt",
+      "saturation_risk": "low",
+      "ai_summary": "",
+      "seed_query": "car loan negative equity repossession math",
+      "thumbnail": "https://yt3.ggpht.com/dGnZMJN2XI63gF06eI7mjZWR5WdOpydbXyNSBltfm3HozP0E2dnjvDj0Y9rEYnWg519PT3_0oA=s88-c-k-c0x00ffffff-no-rj",
+      "first_discovered": "2026-12-15T11:26:56.831590+00:00",
+      "last_updated": "2026-12-15T11:26:56.831590+00:00",
+      "videos": [
+        {
+          "id": "IHXMvrDYuiY",
+          "title": "Toyota Hybrid vs Gas Toyota at 250,000 Miles \u2014 Here's the REAL Cost",
+          "published_at": "2026-11-27T20:00:23Z",
+          "duration_sec": 550,
+          "views": 97
+        },
+        {
+          "id": "_7t8Sw433Hc",
+          "title": "POV: What Happens When You Start Paying Cash for Cars (2026)",
+          "published_at": "2026-11-24T20:00:33Z",
+          "duration_sec": 508,
+          "views": 259
+        },
+        {
+          "id": "tHHNIER0s6g",
+          "title": "Upgrading vs Keeping Your Old Car \u2014 20 Years Later, Here's the Real Winner",
+          "published_at": "2026-11-21T20:00:31Z",
+          "duration_sec": 529,
+          "views": 165
+        },
+        {
+          "id": "1BX4FTIMyHI",
+          "title": "Car Dealers HATE When You DON'T Answer These 3 Questions (2026)",
+          "published_at": "2026-11-19T20:00:39Z",
+          "duration_sec": 517,
+          "views": 80
+        },
+        {
+          "id": "Ti94Kg1veLc",
+          "title": "Why a 7-Year Truck Loan Can Leave You Owing More Than It's Worth",
+          "published_at": "2026-11-17T20:00:00Z",
+          "duration_sec": 520,
+          "views": 30
+        },
+        {
+          "id": "Wclv3vAhdio",
+          "title": "I Ran the Numbers on a New vs Used Car for 10 Years",
+          "published_at": "2026-11-15T20:00:31Z",
+          "duration_sec": 525,
+          "views": 286
+        }
+      ]
+    }
+  ]
+}

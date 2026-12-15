@@ -1,0 +1,15 @@
+{
+  "max_daily_quota": 8500,
+  "queries_per_run": 40,
+  "search_lookback_days": 30,
+  "filters": {
+    "min_subs": 1000,
+    "store_min_subs": 500,
+    "max_subs": 3000,
+    "max_videos": 9,
+    "max_oldest_upload_days": 35,
+    "min_avg_duration_sec": 480,
+    "min_est_rpm": 10.0
+  },
+  "gemini_model": "gemini-2.5-flash"
+}

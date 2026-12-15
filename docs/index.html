@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HRPM Niche Finder</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen font-sans">
+  <div class="max-w-7xl mx-auto px-4 py-8">
+    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
+      <div>
+        <h1 class="text-2xl font-bold tracking-tight text-emerald-400">HRPM Niche Finder</h1>
+        <p id="metaLine" class="text-sm text-slate-400 mt-1">Loading private channel database...</p>
+      </div>
+      <div class="flex gap-2">
+        <button id="resetBtn" class="px-3 py-2 text-sm rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700">Reset Defaults</button>
+        <button id="csvBtn" class="px-4 py-2 text-sm font-medium rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950">Export CSV</button>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+        <div class="text-xs uppercase text-slate-400">Matching Channels</div>
+        <div id="kpiMatched" class="text-2xl font-bold mt-1">0</div>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+        <div class="text-xs uppercase text-slate-400">Avg Est. RPM</div>
+        <div id="kpiRpm" class="text-2xl font-bold text-emerald-400 mt-1">$0</div>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+        <div class="text-xs uppercase text-slate-400">Low Saturation</div>
+        <div id="kpiLowSat" class="text-2xl font-bold text-sky-400 mt-1">0</div>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+        <div class="text-xs uppercase text-slate-400">Total DB Tracked</div>
+        <div id="kpiTotal" class="text-2xl font-bold mt-1">0</div>
+      </div>
+    </div>
+
+    <div class="bg-slate-900 border border-slate-800 rounded-xl p-4 mb-6 grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-3 text-sm">
+      <div class="col-span-2">
+        <label class="block text-xs text-slate-400 mb-1">Search Niche / Title</label>
+        <input id="fSearch" type="text" placeholder="insurance, probate, grid..." class="w-full px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 focus:outline-none focus:border-emerald-400" />
+      </div>
+      <div>
+        <label class="block text-xs text-slate-400 mb-1">Min Subs</label>
+        <input id="fMinSubs" type="number" value="1000" class="w-full px-2 py-1.5 rounded-lg bg-slate-950 border border-slate-700" />
+      </div>
+      <div>
+        <label class="block text-xs text-slate-400 mb-1">Max Subs</label>
+        <input id="fMaxSubs" type="number" value="3000" class="w-full px-2 py-1.5 rounded-lg bg-slate-950 border border-slate-700" />
+      </div>
+      <div>
+        <label class="block text-xs text-slate-400 mb-1">Max Videos</label>
+        <input id="fMaxVids" type="number" value="9" class="w-full px-2 py-1.5 rounded-lg bg-slate-950 border border-slate-700" />
+      </div>
+      <div>
+        <label class="block text-xs text-slate-400 mb-1">Max Age (Days)</label>
+        <input id="fMaxDays" type="number" value="30" class="w-full px-2 py-1.5 rounded-lg bg-slate-950 border border-slate-700" />
+      </div>
+      <div>
+        <label class="block text-xs text-slate-400 mb-1">Min RPM ($)</label>
+        <input id="fMinRpm" type="number" step="0.5" value="10" class="w-full px-2 py-1.5 rounded-lg bg-slate-950 border border-slate-700" />
+      </div>
+      <div>
+        <label class="block text-xs text-slate-400 mb-1">Sort By</label>
+        <select id="fSort" class="w-full px-2 py-1.5 rounded-lg bg-slate-950 border border-slate-700">
+          <option value="views_per_day">Views / Day</option>
+          <option value="est_rpm">Est. RPM</option>
+          <option value="avg_views">Avg Views</option>
+          <option value="outlier_score">Outlier Score</option>
+          <option value="oldest_upload_days">Newest First</option>
+        </select>
+      </div>
+      <div class="col-span-2 md:col-span-4 lg:col-span-8 flex flex-wrap gap-4 pt-1 border-t border-slate-800">
+        <label class="inline-flex items-center gap-2 text-xs text-slate-300 cursor-pointer">
+          <input id="fFaceless" type="checkbox" class="rounded bg-slate-950 border-slate-700" />
+          Faceless Only (Yes / Likely)
+        </label>
+        <label class="inline-flex items-center gap-2 text-xs text-slate-300 cursor-pointer">
+          <input id="fLowSat" type="checkbox" class="rounded bg-slate-950 border-slate-700" />
+          Hide High-Saturation Clones
+        </label>
+      </div>
+    </div>
+
+    <div class="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden">
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-sm">
+          <thead class="bg-slate-950/70 text-xs uppercase text-slate-400 border-b border-slate-800">
+            <tr>
+              <th class="px-4 py-3">Channel & Sub-Niche</th>
+              <th class="px-3 py-3">Subs</th>
+              <th class="px-3 py-3">Vids</th>
+              <th class="px-3 py-3">Age</th>
+              <th class="px-3 py-3">Avg Len</th>
+              <th class="px-3 py-3">Avg Views</th>
+              <th class="px-3 py-3">Views/Day</th>
+              <th class="px-3 py-3">Est. RPM</th>
+              <th class="px-3 py-3">Signals</th>
+            </tr>
+          </thead>
+          <tbody id="tbody" class="divide-y divide-slate-800"></tbody>
+        </table>
+      </div>
+      <div id="emptyState" class="hidden p-10 text-center text-slate-400 text-sm">
+        No channels match these exact sliders yet. Try loosening Min Subs to 500 or Max Age to 35 days while the daily database builds up.
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let allChannels = [];
+    let filtered = [];
+
+    const fmtNum = n => Number(n || 0).toLocaleString();
+    const fmtDur = sec => `${Math.floor(sec / 60)}m ${sec % 60}s`;
+
+    function badge(text, cls) {
+      return `<span class="inline-block px-2 py-0.5 text-xs rounded-full font-medium ${cls}">${text}</span>`;
+    }
+
+    function applyFilters() {
+      const q = document.getElementById("fSearch").value.trim().toLowerCase();
+      const minSubs = Number(document.getElementById("fMinSubs").value) || 0;
+      const maxSubs = Number(document.getElementById("fMaxSubs").value) || 1e9;
+      const maxVids = Number(document.getElementById("fMaxVids").value) || 999;
+      const maxDays = Number(document.getElementById("fMaxDays").value) || 9999;
+      const minRpm = Number(document.getElementById("fMinRpm").value) || 0;
+      const facelessOnly = document.getElementById("fFaceless").checked;
+      const hideHighSat = document.getElementById("fLowSat").checked;
+      const sortBy = document.getElementById("fSort").value;
+
+      filtered = allChannels.filter(c => {
+        if (c.subscribers < minSubs || c.subscribers > maxSubs) return false;
+        if (c.video_count > maxVids) return false;
+        if (c.oldest_upload_days > maxDays) return false;
+        if (c.est_rpm < minRpm) return false;
+        if (facelessOnly && !["yes", "likely"].includes((c.is_faceless || "").toLowerCase())) return false;
+        if (hideHighSat && (c.saturation_risk || "").toLowerCase() === "high") return false;
+        if (q) {
+          const hay = `${c.title} ${c.sub_niche} ${c.rpm_category} ${c.ai_summary} ${c.seed_query} ${(c.videos || []).map(v => v.title).join(" ")}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      filtered.sort((a, b) => sortBy === "oldest_upload_days" ? a[sortBy] - b[sortBy] : b[sortBy] - a[sortBy]);
+      render();
+    }
+
+    function render() {
+      const tbody = document.getElementById("tbody");
+      const empty = document.getElementById("emptyState");
+
+      document.getElementById("kpiMatched").textContent = filtered.length;
+      document.getElementById("kpiTotal").textContent = allChannels.length;
+      const avgRpm = filtered.length ? (filtered.reduce((s, c) => s + c.est_rpm, 0) / filtered.length).toFixed(1) : "0";
+      document.getElementById("kpiRpm").textContent = `$${avgRpm}`;
+      document.getElementById("kpiLowSat").textContent = filtered.filter(c => c.saturation_risk === "low").length;
+
+      if (!filtered.length) {
+        tbody.innerHTML = "";
+        empty.classList.remove("hidden");
+        return;
+      }
+      empty.classList.add("hidden");
+
+      tbody.innerHTML = filtered.map((c, idx) => {
+        const chUrl = `https://www.youtube.com/channel/${c.channel_id}`;
+        const satCls = c.saturation_risk === "low" ? "bg-emerald-500/15 text-emerald-300" : c.saturation_risk === "medium" ? "bg-amber-500/15 text-amber-300" : "bg-rose-500/15 text-rose-300";
+        const faceCls = c.is_faceless === "yes" ? "bg-sky-500/15 text-sky-300" : c.is_faceless === "likely" ? "bg-indigo-500/15 text-indigo-300" : "bg-slate-800 text-slate-400";
+        const vidHtml = (c.videos || []).map(v => `
+          <div class="flex justify-between gap-4 py-1 border-b border-slate-800/60 last:border-0 text-xs">
+            <a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" class="text-sky-300 hover:underline truncate">${v.title}</a>
+            <span class="text-slate-400 shrink-0">${fmtNum(v.views)} views · ${fmtDur(v.duration_sec)} · ${v.published_at.slice(0,10)}</span>
+          </div>
+        `).join("");
+
+        return `
+          <tr class="hover:bg-slate-800/40 cursor-pointer" onclick="document.getElementById('detail-${idx}').classList.toggle('hidden')">
+            <td class="px-4 py-3">
+              <div class="flex items-center gap-3">
+                ${c.thumbnail ? `<img src="${c.thumbnail}" class="w-9 h-9 rounded-full bg-slate-800 shrink-0" />` : ""}
+                <div class="min-w-0">
+                  <a href="${chUrl}" target="_blank" onclick="event.stopPropagation()" class="font-semibold text-white hover:text-emerald-400">${c.title}</a>
+                  <span class="text-xs text-slate-500 ml-1">${c.country}</span>
+                  <div class="text-xs text-emerald-300/90 mt-0.5">${c.sub_niche || c.rpm_category}</div>
+                  ${c.ai_summary ? `<div class="text-xs text-slate-400 mt-0.5 line-clamp-1">${c.ai_summary}</div>` : ""}
+                </div>
+              </div>
+            </td>
+            <td class="px-3 py-3 font-medium">${fmtNum(c.subscribers)}</td>
+            <td class="px-3 py-3">${c.video_count}</td>
+            <td class="px-3 py-3">${c.oldest_upload_days}d</td>
+            <td class="px-3 py-3">${fmtDur(c.avg_duration_sec)}</td>
+            <td class="px-3 py-3 font-medium">${fmtNum(c.avg_views)}</td>
+            <td class="px-3 py-3 text-amber-300 font-medium">${fmtNum(Math.round(c.views_per_day))}</td>
+            <td class="px-3 py-3 font-bold text-emerald-400">$${c.est_rpm}</td>
+            <td class="px-3 py-3 space-y-1">
+              <div>${badge("Face: " + c.is_faceless, faceCls)}</div>
+              <div>${badge("Sat: " + c.saturation_risk, satCls)}</div>
+            </td>
+          </tr>
+          <tr id="detail-${idx}" class="hidden bg-slate-950/70">
+            <td colspan="9" class="px-6 py-3">
+              <div class="text-xs text-slate-400 mb-2">Seed: <span class="text-slate-200">${c.seed_query}</span> · Outlier: <span class="text-slate-200">${c.outlier_score}×</span> · Views/Sub: <span class="text-slate-200">${c.views_per_sub}×</span></div>
+              ${vidHtml}
+            </td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function exportCSV() {
+      const headers = ["title","channel_url","country","subscribers","video_count","oldest_upload_days","avg_duration_sec","avg_views","views_per_day","est_rpm","sub_niche","is_faceless","saturation_risk","ai_summary"];
+      const lines = [headers.join(",")];
+      for (const c of filtered) {
+        const row = [
+          c.title, `https://www.youtube.com/channel/${c.channel_id}`, c.country,
+          c.subscribers, c.video_count, c.oldest_upload_days, c.avg_duration_sec,
+          c.avg_views, c.views_per_day, c.est_rpm, c.sub_niche, c.is_faceless,
+          c.saturation_risk, c.ai_summary
+        ].map(v => `"${String(v ?? "").replace(/"/g, '""')}"`);
+        lines.push(row.join(","));
+      }
+      const blob = new Blob([lines.join("\n")], { type: "text/csv" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `hrpm-niche-finder-${new Date().toISOString().slice(0,10)}.csv`;
+      a.click();
+    }
+
+    document.querySelectorAll("input, select").forEach(el => el.addEventListener("input", applyFilters));
+    document.getElementById("csvBtn").addEventListener("click", exportCSV);
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      document.getElementById("fSearch").value = "";
+      document.getElementById("fMinSubs").value = 1000;
+      document.getElementById("fMaxSubs").value = 3000;
+      document.getElementById("fMaxVids").value = 9;
+      document.getElementById("fMaxDays").value = 30;
+      document.getElementById("fMinRpm").value = 10;
+      document.getElementById("fFaceless").checked = false;
+      document.getElementById("fLowSat").checked = false;
+      applyFilters();
+    });
+
+    fetch("data.json")
+      .then(r => { if (!r.ok) throw new Error("No scan yet"); return r.json(); })
+      .then(d => {
+        allChannels = d.channels || [];
+        document.getElementById("metaLine").textContent =
+          `Last scan: ${new Date(d.generated_at).toLocaleString()} · Quota used: ${fmtNum(d.last_run_quota_used)} / 10,000`;
+        applyFilters();
+      })
+      .catch(() => {
+        document.getElementById("metaLine").textContent = "No scan data yet — trigger the GitHub Action once to populate data.json.";
+        render();
+      });
+  </script>
+</body>
+</html>
