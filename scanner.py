@@ -196,16 +196,24 @@ def estimate_rpm_heuristic(
     return est, category, sat_risk
 
 
-def classify_with_gemini(
-    gemini_key: str,
-    model: str,
+def classify_channel_ai(
+    openrouter_key: str,
+    mistral_key: str,
     channel_title: str,
     channel_desc: str,
     country: str,
     video_titles: list[str],
     heuristic_rpm: float,
 ) -> dict[str, Any] | None:
-    if not gemini_key:
+    if openrouter_key:
+        url = "https://openrouter.ai/api/v1/chat/completions"
+        api_key = openrouter_key
+        model = "openrouter/free"
+    elif mistral_key:
+        url = "https://api.mistral.ai/v1/chat/completions"
+        api_key = mistral_key
+        model = "mistral-small-latest"
+    else:
         return None
 
     prompt = f"""Analyze this small YouTube channel for a high-RPM faceless niche researcher.
@@ -215,27 +223,34 @@ Description: {channel_desc[:500]}
 Video Titles: {json.dumps(video_titles)}
 Heuristic US RPM Estimate: ${heuristic_rpm}
 
-Return ONLY valid JSON with these exact keys:
+Return ONLY a raw JSON object (no markdown, no backticks) with these exact keys:
 - "is_faceless": "yes" | "likely" | "no"
 - "sub_niche": concise 4-to-8 word ultra-specific sub-niche label
 - "est_rpm": number (realistic US long-form RPM in USD, 2 to 25)
 - "saturation_risk": "low" | "medium" | "high" (high if cloning viral fast-food/jet-engine/generic AI templates)
 - "ai_summary": one concrete sentence explaining why this channel is getting traction or what its angle is
 """
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={gemini_key}"
+    headers = {
+        "Authorization": f"Bearer {api_key}",
+        "Content-Type": "application/json",
+    }
     payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2},
+        "model": model,
+        "messages": [{"role": "user", "content": prompt}],
+        "temperature": 0.2,
     }
     try:
-        r = requests.post(url, json=payload, timeout=30)
+        r = requests.post(url, headers=headers, json=payload, timeout=35)
         if r.status_code != 200:
-            print(f"[WARN] Gemini HTTP {r.status_code}: {r.text[:180]}")
+            print(f"[WARN] AI HTTP {r.status_code}: {r.text[:180]}")
             return None
-        text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-        return json.loads(text)
+        content = r.json()["choices"][0]["message"]["content"].strip()
+        match = re.search(r"\{.*\}", content, re.DOTALL)
+        if not match:
+            return None
+        return json.loads(match.group(0))
     except Exception as exc:
-        print(f"[WARN] Gemini parse failed: {exc}")
+        print(f"[WARN] AI parse failed: {exc}")
         return None
 
 
@@ -369,7 +384,8 @@ def main() -> None:
         return
 
     yt_key = os.environ.get("YOUTUBE_API_KEY", "").strip()
-    gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    openrouter_key = os.environ.get("OPENROUTER_API_KEY", "").strip()
+    mistral_key = os.environ.get("MISTRAL_API_KEY", "").strip()
     if not yt_key:
         raise SystemExit("Missing YOUTUBE_API_KEY environment variable.")
 
@@ -565,9 +581,9 @@ def main() -> None:
         sub_niche = rpm_cat
         ai_summary = ""
         if est_rpm >= (flt["min_est_rpm"] - 1.5):
-            ai = classify_with_gemini(
-                gemini_key,
-                config.get("gemini_model", "gemini-2.5-flash"),
+            ai = classify_channel_ai(
+                openrouter_key,
+                mistral_key,
                 ch["title"],
                 ch["description"],
                 ch["country"],
