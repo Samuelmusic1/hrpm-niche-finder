@@ -1,8 +1,10 @@
 from __future__ import annotations
+import html
 import json
 import os
 import re
 import sqlite3
+import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -283,7 +285,89 @@ def export_dashboard_json(conn: sqlite3.Connection, quota_used: int) -> None:
     print(f"[OK] Exported {len(items)} channels to {OUT_JSON}")
 
 
+
+def send_telegram_message(bot_token: str, chat_id: str, html_text: str) -> bool:
+    url = f"https://api.telegram.org/bot{bot_token}/sendMessage"
+    payload = {
+        "chat_id": chat_id,
+        "text": html_text,
+        "parse_mode": "HTML",
+        "disable_web_page_preview": True,
+    }
+    try:
+        r = requests.post(url, json=payload, timeout=20)
+        if r.status_code != 200:
+            print(f"[WARN] Telegram HTTP {r.status_code}: {r.text[:200]}")
+            return False
+        return True
+    except Exception as exc:
+        print(f"[WARN] Telegram request failed: {exc}")
+        return False
+
+
+def format_channel_alert(c: dict[str, Any]) -> str:
+    title = html.escape(str(c.get("title", "Unknown")))
+    country = html.escape(str(c.get("country", "Unknown")))
+    niche = html.escape(str(c.get("sub_niche") or c.get("rpm_category") or "High-RPM"))
+    face = html.escape(str(c.get("is_faceless", "unverified")))
+    sat = html.escape(str(c.get("saturation_risk", "low")))
+    ch_url = f"https://www.youtube.com/channel/{c['channel_id']}"
+
+    lines = [
+        f'<b><a href="{ch_url}">{title}</a></b> ({country})',
+        f"Niche: <b>{niche}</b>",
+        f"Est. RPM: <b>${c.get('est_rpm')}</b> | Subs: <b>{int(c.get('subscribers', 0)):,}</b> | Vids: <b>{c.get('video_count')}</b> | Age: <b>{c.get('oldest_upload_days')}d</b>",
+        f"Avg Views: <b>{int(c.get('avg_views', 0)):,}</b> | Views/Day: <b>{int(round(c.get('views_per_day', 0))):,}</b>",
+        f"Faceless: <code>{face}</code> | Saturation: <code>{sat}</code>",
+    ]
+    summary = (c.get("ai_summary") or "").strip()
+    if summary:
+        lines.append(f"Note: {html.escape(summary)}")
+
+    vids = c.get("videos") or []
+    if vids:
+        top_v = max(vids, key=lambda v: v.get("views", 0))
+        v_title = html.escape(str(top_v.get("title", ""))[:90])
+        v_url = f"https://www.youtube.com/watch?v={top_v['id']}"
+        lines.append(f'Top Vid: <a href="{v_url}">{v_title}</a> ({int(top_v.get("views", 0)):,} views)')
+
+    return "\n".join(lines)
+
+
+def notify_telegram_new_channels(bot_token: str, chat_id: str, new_channels: list[dict[str, Any]]) -> None:
+    if not bot_token or not chat_id or not new_channels:
+        return
+    header = f"<b>HRPM Niche Finder</b> — {len(new_channels)} new high-RPM micro-channel(s) found\n"
+    chunk = header
+    for c in new_channels:
+        block = "\n" + format_channel_alert(c) + "\n"
+        if len(chunk) + len(block) > 3800:
+            send_telegram_message(bot_token, chat_id, chunk)
+            chunk = block.lstrip()
+        else:
+            chunk += block
+    if chunk.strip():
+        send_telegram_message(bot_token, chat_id, chunk)
+    print(f"[OK] Sent Telegram alert for {len(new_channels)} new channel(s)")
+
+
 def main() -> None:
+    tg_token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    tg_chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+
+    if "--test-tg" in sys.argv:
+        if not tg_token or not tg_chat_id:
+            raise SystemExit("Set TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID before running --test-tg.")
+        sample = []
+        if OUT_JSON.exists():
+            sample = (json.loads(OUT_JSON.read_text(encoding="utf-8")).get("channels") or [])[:2]
+        if sample:
+            notify_telegram_new_channels(tg_token, tg_chat_id, sample)
+        else:
+            ok = send_telegram_message(tg_token, tg_chat_id, "<b>HRPM Niche Finder</b> — Telegram alerts connected.")
+            print("[OK] Test message sent" if ok else "[ERR] Test message failed")
+        return
+
     yt_key = os.environ.get("YOUTUBE_API_KEY", "").strip()
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not yt_key:
@@ -395,6 +479,7 @@ def main() -> None:
     print(f"[INFO] {len(survivors)} channels passed subs/video-count gate (quota used: {budget.used})")
 
     matched_count = 0
+    new_matches: list[dict[str, Any]] = []
     for ch in survivors:
         cid = ch["channel_id"]
         pl_data = yt_get(
@@ -528,10 +613,31 @@ def main() -> None:
             ),
         )
         mark_seen(conn, cid, "matched", f"rpm={est_rpm}", now_iso)
+        if existing is None:
+            new_matches.append(
+                {
+                    "channel_id": cid,
+                    "title": ch["title"],
+                    "country": ch["country"] or "Unknown",
+                    "subscribers": ch["subscribers"],
+                    "video_count": ch["video_count"],
+                    "oldest_upload_days": oldest_days,
+                    "avg_views": avg_views,
+                    "views_per_day": views_per_day,
+                    "est_rpm": est_rpm,
+                    "rpm_category": rpm_cat,
+                    "is_faceless": is_faceless,
+                    "sub_niche": sub_niche,
+                    "saturation_risk": sat_risk,
+                    "ai_summary": ai_summary,
+                    "videos": list(reversed(videos)),
+                }
+            )
         matched_count += 1
 
     conn.commit()
     export_dashboard_json(conn, budget.used)
+    notify_telegram_new_channels(tg_token, tg_chat_id, new_matches)
     print(f"[DONE] Saved {matched_count} high-RPM micro-channels. Total quota used: {budget.used}/{budget.limit}")
 
 
