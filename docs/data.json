@@ -1,8 +1,82 @@
 {
-  "generated_at": "2026-12-15T11:28:32.964000+00:00",
-  "last_run_quota_used": 8016,
-  "total_channels": 2,
+  "generated_at": "2026-12-16T18:55:32.942531+00:00",
+  "last_run_quota_used": 8040,
+  "total_channels": 5,
   "channels": [
+    {
+      "channel_id": "UCvR6UmS0o6IDsi4thBUdKig",
+      "title": "Retiree Math Strategist",
+      "handle": "@retireemathstrategist-us",
+      "country": "US",
+      "subscribers": 519,
+      "video_count": 6,
+      "total_views": 10,
+      "oldest_upload": "2026-11-29T15:13:09Z",
+      "oldest_upload_days": 17,
+      "newest_upload": "2026-12-14T15:30:12Z",
+      "avg_duration_sec": 1196,
+      "long_video_count": 6,
+      "shorts_count": 0,
+      "avg_views": 1,
+      "max_views": 3,
+      "outlier_score": 3.0,
+      "views_per_sub": 0.02,
+      "views_per_day": 0.6,
+      "est_rpm": 21.4,
+      "rpm_category": "Insurance & Claims",
+      "is_faceless": "likely",
+      "sub_niche": "US retirement financial decision modeling",
+      "saturation_risk": "low",
+      "ai_summary": "The channel gains traction by using official government data (SSA, IRS, CMS) to mathematically debunk popular retirement myths like downsizing or moving to cheaper states, presenting counterintuitive findings through transparent spreadsheet-style walkthroughs.",
+      "seed_query": "medicare IRMAA brackets surcharge appeal",
+      "thumbnail": "https://yt3.ggpht.com/YeRx3ATOljcjHdA-XHx9prWtXOoqgZ5U-Afbch2ZLjRLSVX1Y-j4aANvU1LsOe8pbV_sOg1oKA=s88-c-k-c0x00ffffff-no-rj",
+      "first_discovered": "2026-12-16T18:53:49.037600+00:00",
+      "last_updated": "2026-12-16T18:53:49.037600+00:00",
+      "videos": [
+        {
+          "id": "RsuN5iOztjo",
+          "title": "At 73, the IRS Sends You a Bill for Your 401(k). Here\u2019s How Big It Gets!",
+          "published_at": "2026-12-14T15:30:12Z",
+          "duration_sec": 1207,
+          "views": 0
+        },
+        {
+          "id": "8tTZH8BC2Rg",
+          "title": "2027 Social Security Changes Most Retirees Will Miss: The Real Math!",
+          "published_at": "2026-12-11T15:30:28Z",
+          "duration_sec": 1241,
+          "views": 0
+        },
+        {
+          "id": "MaHTyA3ioIw",
+          "title": "Social Security for Couples: Both at 62, or One Waits Until 70???",
+          "published_at": "2026-12-08T15:30:05Z",
+          "duration_sec": 1096,
+          "views": 0
+        },
+        {
+          "id": "FZbny57I0Fo",
+          "title": "House in a Trust, Given to the Kids, or Kept? What Medicaid Takes!",
+          "published_at": "2026-12-05T15:30:38Z",
+          "duration_sec": 1146,
+          "views": 1
+        },
+        {
+          "id": "TIjA8-3GaHs",
+          "title": "Why Downsizing to a Condo Is Backfiring on Retirees (The Real Math)!",
+          "published_at": "2026-12-01T17:00:39Z",
+          "duration_sec": 1187,
+          "views": 3
+        },
+        {
+          "id": "11XgvGu3PJg",
+          "title": "Why Moving to a Cheaper State Is Backfiring on Retirees!",
+          "published_at": "2026-11-29T15:13:09Z",
+          "duration_sec": 1303,
+          "views": 3
+        }
+      ]
+    },
     {
       "channel_id": "UC3SbiyQ4u0dqBsvgfOApg3w",
       "title": "America Engineered",
@@ -169,6 +243,175 @@
           "published_at": "2026-11-15T20:00:31Z",
           "duration_sec": 525,
           "views": 286
+        }
+      ]
+    },
+    {
+      "channel_id": "UCFdEvc70NRtOjDWjqvuQRKQ",
+      "title": "Unseen Supply",
+      "handle": "@unseen_supply",
+      "country": "US",
+      "subscribers": 704,
+      "video_count": 6,
+      "total_views": 271,
+      "oldest_upload": "2026-12-01T13:00:13Z",
+      "oldest_upload_days": 15,
+      "newest_upload": "2026-12-14T13:00:08Z",
+      "avg_duration_sec": 969,
+      "long_video_count": 6,
+      "shorts_count": 0,
+      "avg_views": 0,
+      "max_views": 1,
+      "outlier_score": 1.0,
+      "views_per_sub": 0.38,
+      "views_per_day": 18.1,
+      "est_rpm": 14.9,
+      "rpm_category": "Industrial, Energy & Logistics",
+      "is_faceless": "likely",
+      "sub_niche": "hidden industrial monopolies and bottlenecks",
+      "saturation_risk": "low",
+      "ai_summary": "The channel gains traction by turning obscure primary filings and industrial choke points into compelling, no-fluff long-form documentaries about the hidden monopolies running the global economy.",
+      "seed_query": "power grid transformer shortage data center",
+      "thumbnail": "https://yt3.ggpht.com/MqpvzQXPQA1Rl4YZa3o2KWoyduVwFiArHNJdyjxhr3LsiSAgfpp5yMZlTrq2YN-IYEIaXR8wUKw=s88-c-k-c0x00ffffff-no-rj",
+      "first_discovered": "2026-12-16T18:53:49.037600+00:00",
+      "last_updated": "2026-12-16T18:53:49.037600+00:00",
+      "videos": [
+        {
+          "id": "ec1oys0D0P0",
+          "title": "How 1 Company Controls 80% of Glasses",
+          "published_at": "2026-12-14T13:00:08Z",
+          "duration_sec": 984,
+          "views": 0
+        },
+        {
+          "id": "9YCoyG8fEwQ",
+          "title": "The $10B Club Controlling Jet Engines",
+          "published_at": "2026-12-11T13:00:11Z",
+          "duration_sec": 862,
+          "views": 1
+        },
+        {
+          "id": "9IJRHT_0Z_k",
+          "title": "Why America Ran Out of $500,000 Transformers",
+          "published_at": "2026-12-09T13:00:05Z",
+          "duration_sec": 1021,
+          "views": 0
+        },
+        {
+          "id": "23iL_Khclgk",
+          "title": "Why $10 Trillion a Day Travels Through a Garden Hose",
+          "published_at": "2026-12-07T13:00:28Z",
+          "duration_sec": 1081,
+          "views": 1
+        },
+        {
+          "id": "BbbFvmusRoE",
+          "title": "America Is Running Out of Power \u2014 Inside the AI Crunch",
+          "published_at": "2026-12-04T13:00:10Z",
+          "duration_sec": 1265,
+          "views": 1
+        },
+        {
+          "id": "pPZJh7jRYHU",
+          "title": "Why Only One Company on Earth Can Make This Machine",
+          "published_at": "2026-12-01T13:00:13Z",
+          "duration_sec": 602,
+          "views": 0
+        }
+      ]
+    },
+    {
+      "channel_id": "UCtLg97DibanN6uyby_YE8wQ",
+      "title": "Amberwood Drama",
+      "handle": "@amberwooddrama",
+      "country": "US",
+      "subscribers": 766,
+      "video_count": 9,
+      "total_views": 154024,
+      "oldest_upload": "2026-12-08T03:54:45Z",
+      "oldest_upload_days": 8,
+      "newest_upload": "2026-12-16T00:00:18Z",
+      "avg_duration_sec": 9210,
+      "long_video_count": 9,
+      "shorts_count": 0,
+      "avg_views": 17928,
+      "max_views": 129913,
+      "outlier_score": 7.25,
+      "views_per_sub": 201.08,
+      "views_per_day": 19253.0,
+      "est_rpm": 14.8,
+      "rpm_category": "Business & Economics",
+      "is_faceless": "yes",
+      "sub_niche": "Chinese web novel revenge romance shorts",
+      "saturation_risk": "high",
+      "ai_summary": "The channel adapts popular Chinese web novel tropes like rebirth and revenge into clickbaity short dramas using AI narration and visuals for high-volume storytelling.",
+      "seed_query": "why only two companies control",
+      "thumbnail": "https://yt3.ggpht.com/Wtxx6vZ7ETII-kmbPvMhxihlP157fYjOzdoruwZsmca2AUu6A3wiVXQmDg0HEUnOj9sEW9Zp=s88-c-k-c0x00ffffff-no-rj",
+      "first_discovered": "2026-12-16T18:53:49.037600+00:00",
+      "last_updated": "2026-12-16T18:53:49.037600+00:00",
+      "videos": [
+        {
+          "id": "-T-NObe6bds",
+          "title": "My sister turned him down for being poor. Now my family wants me to marry him #drama",
+          "published_at": "2026-12-16T00:00:18Z",
+          "duration_sec": 6412,
+          "views": 1751
+        },
+        {
+          "id": "dQavL2CMazo",
+          "title": "A hoe hit me at my gate. I rose with power and fixed the school steps; she went pale #drama",
+          "published_at": "2026-12-15T00:00:01Z",
+          "duration_sec": 13506,
+          "views": 1851
+        },
+        {
+          "id": "wj4eRRM73d4",
+          "title": "The bully wanted my daughter for the debt! I tore up the IOU; he was speechless!#drama",
+          "published_at": "2026-12-14T00:00:23Z",
+          "duration_sec": 10757,
+          "views": 92
+        },
+        {
+          "id": "CT5Gx4IS8s0",
+          "title": "I gave up the farm for an old ox and mine shares! When I sold, my brothers went pale!#drama",
+          "published_at": "2026-12-13T00:00:00Z",
+          "duration_sec": 8980,
+          "views": 2027
+        },
+        {
+          "id": "-H9ZqgPSvk4",
+          "title": "He made me serve at his wedding; I reclaimed the house and cut the dowry, he froze #drama",
+          "published_at": "2026-12-12T00:00:05Z",
+          "duration_sec": 8419,
+          "views": 17282
+        },
+        {
+          "id": "eq8Gg6WJOBM",
+          "title": "I got $450K when we broke up! I planned an easy life, but three women want me now!#drama",
+          "published_at": "2026-12-11T00:00:13Z",
+          "duration_sec": 7716,
+          "views": 129913
+        },
+        {
+          "id": "03g3EXN0o9M",
+          "title": "My in-laws mocked my brother for being a guard, so I took back my savings and left!#drama",
+          "published_at": "2026-12-10T00:00:34Z",
+          "duration_sec": 7388,
+          "views": 6906
+        },
+        {
+          "id": "76x8t5Bija0",
+          "title": "My in-laws took my dragon pearl! Reborn, I sold it and walked away from them!#drama",
+          "published_at": "2026-12-09T02:26:40Z",
+          "duration_sec": 9633,
+          "views": 310
+        },
+        {
+          "id": "Tu28fLAqIXY",
+          "title": "He mocked my herbs at his feast. I laid out his forged papers, and he went pale!#drama",
+          "published_at": "2026-12-08T03:54:45Z",
+          "duration_sec": 10087,
+          "views": 1225
         }
       ]
     }
