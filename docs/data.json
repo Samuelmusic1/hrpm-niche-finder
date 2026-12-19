@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T14:58:43.718303+00:00",
+  "generated_at": "2026-12-19T14:05:16.883487+00:00",
   "last_run_quota_used": 8008,
-  "total_channels": 5,
+  "total_channels": 6,
   "channels": [
     {
       "channel_id": "UCvR6UmS0o6IDsi4thBUdKig",
@@ -169,6 +169,101 @@
           "published_at": "2026-11-30T15:05:13Z",
           "duration_sec": 1731,
           "views": 105
+        }
+      ]
+    },
+    {
+      "channel_id": "UCLV2UgZZRScF00srkHOJ4LA",
+      "title": "Capital Verdict",
+      "handle": "@capitalverdicthq",
+      "country": "US",
+      "subscribers": 1370,
+      "video_count": 9,
+      "total_views": 23,
+      "oldest_upload": "2026-12-15T15:06:07Z",
+      "oldest_upload_days": 3,
+      "newest_upload": "2026-12-19T13:31:26Z",
+      "avg_duration_sec": 687,
+      "long_video_count": 7,
+      "shorts_count": 2,
+      "avg_views": 5,
+      "max_views": 13,
+      "outlier_score": 2.6,
+      "views_per_sub": 0.02,
+      "views_per_day": 7.7,
+      "est_rpm": 16.0,
+      "rpm_category": "Legal, Probate & Estate",
+      "is_faceless": "yes",
+      "sub_niche": "Wall Street collapse and corporate bankruptcy documentaries",
+      "saturation_risk": "medium",
+      "ai_summary": "Capital Verdict gains traction by converting verified financial documents\u2014SEC filings, earnings calls, court records\u2014and named billionaire warnings into daily clickbait-titled documentaries that monetize audience fear of market crashes at premium finance RPMs.",
+      "seed_query": "banking crisis bail in monetary history",
+      "thumbnail": "https://yt3.ggpht.com/pfTXkJO_V9S2rW4vfeqz_npxnXkRKA84kbDRag0X0rVBYIjR2u36ZP6kSz8BW8CeP0U76irE=s88-c-k-c0x00ffffff-no-rj",
+      "first_discovered": "2026-12-19T14:04:35.382554+00:00",
+      "last_updated": "2026-12-19T14:04:35.382554+00:00",
+      "videos": [
+        {
+          "id": "muhK4DU7Dvw",
+          "title": "Geoffrey Hinton Split His Savings. Here Are the 2 Bank Risks Beyond FDIC",
+          "published_at": "2026-12-19T13:31:26Z",
+          "duration_sec": 605,
+          "views": 0
+        },
+        {
+          "id": "6KSeKl3w3QA",
+          "title": "Brightspeed Filed for Bankruptcy. Who's Exposed to the Est. $4B at Risk?",
+          "published_at": "2026-12-18T22:37:45Z",
+          "duration_sec": 639,
+          "views": 7
+        },
+        {
+          "id": "AXfdHfmIQLw",
+          "title": "America's Frozen Housing Trap: 7.4% Rates & 64,000 ARM Resets #shorts",
+          "published_at": "2026-12-18T18:05:01Z",
+          "duration_sec": 40,
+          "views": 0
+        },
+        {
+          "id": "5vYoR7E_Jv4",
+          "title": "Mohamed El-Erian: If AI Financing Cracks, Why Washington Can't Bail It Out",
+          "published_at": "2026-12-18T16:10:52Z",
+          "duration_sec": 642,
+          "views": 9
+        },
+        {
+          "id": "vBqvV6CcX_Y",
+          "title": "Wall Street's 145-Year Valuation Warning: Big Money Exits Tech #shorts",
+          "published_at": "2026-12-18T14:15:01Z",
+          "duration_sec": 38,
+          "views": 0
+        },
+        {
+          "id": "ZLVt9Q4B1dQ",
+          "title": "Ray Dalio & Jamie Dimon's 3-Year Warning: Why the U.S. Bond Market Could Crack First",
+          "published_at": "2026-12-18T13:43:06Z",
+          "duration_sec": 666,
+          "views": 3
+        },
+        {
+          "id": "IKOjHoHUT9U",
+          "title": "America's Frozen Housing Trap: Why 7.4% Mortgages Are Backfiring On Homeowners",
+          "published_at": "2026-12-17T13:30:01Z",
+          "duration_sec": 699,
+          "views": 0
+        },
+        {
+          "id": "CT7ZOVCNGJY",
+          "title": "Wall Street's 145-Year Valuation Warning: Why Big Money Is Quietly Dumping Tech",
+          "published_at": "2026-12-16T15:34:35Z",
+          "duration_sec": 821,
+          "views": 13
+        },
+        {
+          "id": "pfsxVFpyhWw",
+          "title": "Wall Street Just Unlocked $10.8 Trillion in 401(k)s \u2014 While Private Credit Freezes Withdrawals",
+          "published_at": "2026-12-15T15:06:07Z",
+          "duration_sec": 739,
+          "views": 8
         }
       ]
     },
