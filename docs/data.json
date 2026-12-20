@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T14:05:16.883487+00:00",
-  "last_run_quota_used": 8008,
-  "total_channels": 6,
+  "generated_at": "2026-12-20T14:29:10.809258+00:00",
+  "last_run_quota_used": 8012,
+  "total_channels": 7,
   "channels": [
     {
       "channel_id": "UCvR6UmS0o6IDsi4thBUdKig",
@@ -12,7 +12,7 @@
       "video_count": 6,
       "total_views": 10,
       "oldest_upload": "2026-11-29T15:13:09Z",
-      "oldest_upload_days": 17,
+      "oldest_upload_days": 20,
       "newest_upload": "2026-12-14T15:30:12Z",
       "avg_duration_sec": 1196,
       "long_video_count": 6,
@@ -21,17 +21,17 @@
       "max_views": 3,
       "outlier_score": 3.0,
       "views_per_sub": 0.02,
-      "views_per_day": 0.6,
-      "est_rpm": 21.4,
+      "views_per_day": 0.5,
+      "est_rpm": 17.2,
       "rpm_category": "Insurance & Claims",
-      "is_faceless": "likely",
-      "sub_niche": "US retirement financial decision modeling",
+      "is_faceless": "yes",
+      "sub_niche": "Retirement financial decision math",
       "saturation_risk": "low",
-      "ai_summary": "The channel gains traction by using official government data (SSA, IRS, CMS) to mathematically debunk popular retirement myths like downsizing or moving to cheaper states, presenting counterintuitive findings through transparent spreadsheet-style walkthroughs.",
+      "ai_summary": "It attracts retirees seeking clear, data\u2011driven math without hype, filling a gap for trustworthy, simple financial guidance.",
       "seed_query": "medicare IRMAA brackets surcharge appeal",
       "thumbnail": "https://yt3.ggpht.com/YeRx3ATOljcjHdA-XHx9prWtXOoqgZ5U-Afbch2ZLjRLSVX1Y-j4aANvU1LsOe8pbV_sOg1oKA=s88-c-k-c0x00ffffff-no-rj",
       "first_discovered": "2026-12-16T18:53:49.037600+00:00",
-      "last_updated": "2026-12-16T18:53:49.037600+00:00",
+      "last_updated": "2026-12-20T14:27:42.351769+00:00",
       "videos": [
         {
           "id": "RsuN5iOztjo",
@@ -348,9 +348,9 @@
       "country": "US",
       "subscribers": 704,
       "video_count": 6,
-      "total_views": 271,
+      "total_views": 272,
       "oldest_upload": "2026-12-01T13:00:13Z",
-      "oldest_upload_days": 15,
+      "oldest_upload_days": 19,
       "newest_upload": "2026-12-14T13:00:08Z",
       "avg_duration_sec": 969,
       "long_video_count": 6,
@@ -358,18 +358,18 @@
       "avg_views": 0,
       "max_views": 1,
       "outlier_score": 1.0,
-      "views_per_sub": 0.38,
-      "views_per_day": 18.1,
-      "est_rpm": 14.9,
+      "views_per_sub": 0.39,
+      "views_per_day": 14.3,
+      "est_rpm": 15.4,
       "rpm_category": "Industrial, Energy & Logistics",
-      "is_faceless": "likely",
-      "sub_niche": "hidden industrial monopolies and bottlenecks",
-      "saturation_risk": "low",
-      "ai_summary": "The channel gains traction by turning obscure primary filings and industrial choke points into compelling, no-fluff long-form documentaries about the hidden monopolies running the global economy.",
+      "is_faceless": "yes",
+      "sub_niche": "Industrial monopoly & supply-chain chokepoint documentaries",
+      "saturation_risk": "medium",
+      "ai_summary": "Unseen Supply gets traction by framing obscure industrial bottlenecks \u2014 single-source chip machines, transformer shortages, grid interconnection queues \u2014 as 'only one company on Earth' scarcity mysteries backed by primary filings, pulling high-CPM finance, eng",
       "seed_query": "power grid transformer shortage data center",
       "thumbnail": "https://yt3.ggpht.com/MqpvzQXPQA1Rl4YZa3o2KWoyduVwFiArHNJdyjxhr3LsiSAgfpp5yMZlTrq2YN-IYEIaXR8wUKw=s88-c-k-c0x00ffffff-no-rj",
       "first_discovered": "2026-12-16T18:53:49.037600+00:00",
-      "last_updated": "2026-12-16T18:53:49.037600+00:00",
+      "last_updated": "2026-12-20T14:27:42.351769+00:00",
       "videos": [
         {
           "id": "ec1oys0D0P0",
@@ -390,7 +390,7 @@
           "title": "Why America Ran Out of $500,000 Transformers",
           "published_at": "2026-12-09T13:00:05Z",
           "duration_sec": 1021,
-          "views": 0
+          "views": 1
         },
         {
           "id": "23iL_Khclgk",
@@ -507,6 +507,66 @@
           "published_at": "2026-12-08T03:54:45Z",
           "duration_sec": 10087,
           "views": 1225
+        }
+      ]
+    },
+    {
+      "channel_id": "UCS-xF8K4RpwzkI06szC26Kw",
+      "title": "Market Blowups",
+      "handle": "@marketblowups",
+      "country": "US",
+      "subscribers": 1930,
+      "video_count": 4,
+      "total_views": 103,
+      "oldest_upload": "2026-12-17T15:22:38Z",
+      "oldest_upload_days": 2,
+      "newest_upload": "2026-12-19T15:00:10Z",
+      "avg_duration_sec": 985,
+      "long_video_count": 2,
+      "shorts_count": 0,
+      "avg_views": 43,
+      "max_views": 83,
+      "outlier_score": 1.93,
+      "views_per_sub": 0.05,
+      "views_per_day": 51.5,
+      "est_rpm": 13.6,
+      "rpm_category": "Business & Economics",
+      "is_faceless": "likely",
+      "sub_niche": "historical trading disaster documentaries",
+      "saturation_risk": "low",
+      "ai_summary": "The channel gains traction by turning notorious trading disasters into fast, chart-driven documentaries that attract high-CPM finance advertisers.",
+      "seed_query": "banking crisis bail in monetary history",
+      "thumbnail": "https://yt3.ggpht.com/5J0tqzlp291ypZVopXirnryXzq8-prhgg1_gyOxRPXg54r_axy8oi3RWcl6Gu0dQ33NGkRpJvCI=s88-c-k-c0x00ffffff-no-rj",
+      "first_discovered": "2026-12-20T14:27:42.351769+00:00",
+      "last_updated": "2026-12-20T14:27:42.351769+00:00",
+      "videos": [
+        {
+          "id": "9sdLEZ9Ruz8",
+          "title": "Archegos: The Margin Call That Cost Wall Street $10 Billion",
+          "published_at": "2026-12-19T15:00:10Z",
+          "duration_sec": 864,
+          "views": 3
+        },
+        {
+          "id": "3P9Di8VyzgQ",
+          "title": "Citron Called GameStop Buyers 'Suckers.' Eight Days Later... #shorts",
+          "published_at": "2026-12-17T15:23:39Z",
+          "duration_sec": 89,
+          "views": 16
+        },
+        {
+          "id": "oR-hQZt3Vwk",
+          "title": "Robinhood Got a $3.7 Billion Bill Before Breakfast #shorts",
+          "published_at": "2026-12-17T15:23:31Z",
+          "duration_sec": 86,
+          "views": 13
+        },
+        {
+          "id": "NJuO89EmbNI",
+          "title": "GameStop Squeeze: The 5:11 AM Bill That Froze Robinhood",
+          "published_at": "2026-12-17T15:22:38Z",
+          "duration_sec": 1106,
+          "views": 83
         }
       ]
     }
