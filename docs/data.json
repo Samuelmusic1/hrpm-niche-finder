@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-22T15:50:20.667053+00:00",
-  "last_run_quota_used": 8005,
-  "total_channels": 7,
+  "generated_at": "2026-12-23T15:50:01.174115+00:00",
+  "last_run_quota_used": 8022,
+  "total_channels": 8,
   "channels": [
     {
       "channel_id": "UCvR6UmS0o6IDsi4thBUdKig",
       "title": "Retiree Math Strategist",
       "handle": "@retireemathstrategist-us",
       "country": "US",
-      "subscribers": 519,
+      "subscribers": 518,
       "video_count": 6,
       "total_views": 10,
       "oldest_upload": "2026-11-29T15:13:09Z",
-      "oldest_upload_days": 20,
+      "oldest_upload_days": 24,
       "newest_upload": "2026-12-14T15:30:12Z",
       "avg_duration_sec": 1196,
       "long_video_count": 6,
@@ -21,17 +21,17 @@
       "max_views": 3,
       "outlier_score": 3.0,
       "views_per_sub": 0.02,
-      "views_per_day": 0.5,
-      "est_rpm": 17.2,
+      "views_per_day": 0.4,
+      "est_rpm": 21.4,
       "rpm_category": "Insurance & Claims",
-      "is_faceless": "yes",
-      "sub_niche": "Retirement financial decision math",
-      "saturation_risk": "low",
-      "ai_summary": "It attracts retirees seeking clear, data\u2011driven math without hype, filling a gap for trustworthy, simple financial guidance.",
+      "is_faceless": "likely",
+      "sub_niche": "US retiree retirement decision math explainer",
+      "saturation_risk": "medium",
+      "ai_summary": "It gets traction by combining ultra-specific US retirement scenarios with official data, worked math, and clear charts to answer high-intent money decisions for soon-to-retire and current retirees.",
       "seed_query": "medicare IRMAA brackets surcharge appeal",
       "thumbnail": "https://yt3.ggpht.com/YeRx3ATOljcjHdA-XHx9prWtXOoqgZ5U-Afbch2ZLjRLSVX1Y-j4aANvU1LsOe8pbV_sOg1oKA=s88-c-k-c0x00ffffff-no-rj",
       "first_discovered": "2026-12-16T18:53:49.037600+00:00",
-      "last_updated": "2026-12-20T14:27:42.351769+00:00",
+      "last_updated": "2026-12-23T15:45:28.485602+00:00",
       "videos": [
         {
           "id": "RsuN5iOztjo",
@@ -350,7 +350,7 @@
       "video_count": 6,
       "total_views": 272,
       "oldest_upload": "2026-12-01T13:00:13Z",
-      "oldest_upload_days": 19,
+      "oldest_upload_days": 22,
       "newest_upload": "2026-12-14T13:00:08Z",
       "avg_duration_sec": 969,
       "long_video_count": 6,
@@ -359,17 +359,17 @@
       "max_views": 1,
       "outlier_score": 1.0,
       "views_per_sub": 0.39,
-      "views_per_day": 14.3,
-      "est_rpm": 15.4,
+      "views_per_day": 12.4,
+      "est_rpm": 14.9,
       "rpm_category": "Industrial, Energy & Logistics",
       "is_faceless": "yes",
-      "sub_niche": "Industrial monopoly & supply-chain chokepoint documentaries",
-      "saturation_risk": "medium",
-      "ai_summary": "Unseen Supply gets traction by framing obscure industrial bottlenecks \u2014 single-source chip machines, transformer shortages, grid interconnection queues \u2014 as 'only one company on Earth' scarcity mysteries backed by primary filings, pulling high-CPM finance, eng",
+      "sub_niche": "hidden choke points in global industrial supply chains",
+      "saturation_risk": "high",
+      "ai_summary": "Its angle is exposing hidden industrial choke points, such as single suppliers, grid limits, and bottleneck bottlenecks, through primary-source explainers with no hype.",
       "seed_query": "power grid transformer shortage data center",
       "thumbnail": "https://yt3.ggpht.com/MqpvzQXPQA1Rl4YZa3o2KWoyduVwFiArHNJdyjxhr3LsiSAgfpp5yMZlTrq2YN-IYEIaXR8wUKw=s88-c-k-c0x00ffffff-no-rj",
       "first_discovered": "2026-12-16T18:53:49.037600+00:00",
-      "last_updated": "2026-12-20T14:27:42.351769+00:00",
+      "last_updated": "2026-12-23T15:45:28.485602+00:00",
       "videos": [
         {
           "id": "ec1oys0D0P0",
@@ -567,6 +567,94 @@
           "published_at": "2026-12-17T15:22:38Z",
           "duration_sec": 1106,
           "views": 83
+        }
+      ]
+    },
+    {
+      "channel_id": "UC-w8tdzZGyCxRIvifACQPuA",
+      "title": "MacroLens ",
+      "handle": "@ytmacrolensyt",
+      "country": "US",
+      "subscribers": 1190,
+      "video_count": 9,
+      "total_views": 278963,
+      "oldest_upload": "2026-12-16T07:31:47Z",
+      "oldest_upload_days": 7,
+      "newest_upload": "2026-12-23T15:18:27Z",
+      "avg_duration_sec": 864,
+      "long_video_count": 8,
+      "shorts_count": 0,
+      "avg_views": 35665,
+      "max_views": 110333,
+      "outlier_score": 3.09,
+      "views_per_sub": 234.42,
+      "views_per_day": 39851.9,
+      "est_rpm": 12.1,
+      "rpm_category": "Business & Economics",
+      "is_faceless": "likely",
+      "sub_niche": "US macroeconomic chart analysis for investors",
+      "saturation_risk": "low",
+      "ai_summary": "It pairs urgent macroeconomic headlines with verifiable chart data to attract high-paying finance advertisers without showing a host.",
+      "seed_query": "why only two companies control",
+      "thumbnail": "https://yt3.ggpht.com/lYgn7g5UMHTwbby2rYNrM1X7yNNA1xLXfO0JJIUI0XZPMvFHCRs9vT6EV0_lp7GyHfVxsOoaiQ=s88-c-k-c0x00ffffff-no-rj",
+      "first_discovered": "2026-12-23T15:45:28.485602+00:00",
+      "last_updated": "2026-12-23T15:45:28.485602+00:00",
+      "videos": [
+        {
+          "id": "4ninZXw7bMI",
+          "title": "THE STOCK MARKET'S 2027 RESET WILL BE \"HISTORIC\"",
+          "published_at": "2026-12-23T15:18:27Z",
+          "duration_sec": 617,
+          "views": 73
+        },
+        {
+          "id": "JXjFMWYjidM",
+          "title": "THE BANKING SYSTEM JUST TRIGGERED THE \"UNTHINKABLE\"",
+          "published_at": "2026-12-22T12:26:58Z",
+          "duration_sec": 1155,
+          "views": 110333
+        },
+        {
+          "id": "pLoCm2BjbZc",
+          "title": "THIS IS WHAT \"ALWAYS\" SHOWS UP BEFORE A STOCK MARKET CRASH",
+          "published_at": "2026-12-21T11:46:44Z",
+          "duration_sec": 1170,
+          "views": 22585
+        },
+        {
+          "id": "dG5Kgr3Pw6k",
+          "title": "THE MARKET IS HIDING A \"DANGEROUS\" SECRET",
+          "published_at": "2026-12-20T08:51:57Z",
+          "duration_sec": 656,
+          "views": 2279
+        },
+        {
+          "id": "HwyLkC_xKX8",
+          "title": "Is the Housing Market Already Worse Than in 2008?",
+          "published_at": "2026-12-19T15:38:29Z",
+          "duration_sec": 944,
+          "views": 6777
+        },
+        {
+          "id": "rAW2uGhCiSk",
+          "title": "SOMETHING \"TERRIBLE\" IS COMING FOR THE STOCK MARKET",
+          "published_at": "2026-12-18T10:26:12Z",
+          "duration_sec": 922,
+          "views": 58776
+        },
+        {
+          "id": "Qc8pfZsH7ik",
+          "title": "THE \"UNTHINKABLE\" JUST TRIGGERED IN THE BANKING SYSTEM",
+          "published_at": "2026-12-17T06:26:24Z",
+          "duration_sec": 907,
+          "views": 77303
+        },
+        {
+          "id": "Ek8wXPjETFk",
+          "title": "THE FED JUST BROKE A 43-YEAR HABIT STOCKS RELY ON",
+          "published_at": "2026-12-16T07:31:47Z",
+          "duration_sec": 541,
+          "views": 7198
         }
       ]
     }
