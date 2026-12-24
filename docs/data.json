@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T15:50:01.174115+00:00",
-  "last_run_quota_used": 8022,
-  "total_channels": 8,
+  "generated_at": "2026-12-24T15:40:56.375609+00:00",
+  "last_run_quota_used": 8016,
+  "total_channels": 9,
   "channels": [
     {
       "channel_id": "UCvR6UmS0o6IDsi4thBUdKig",
@@ -567,6 +567,59 @@
           "published_at": "2026-12-17T15:22:38Z",
           "duration_sec": 1106,
           "views": 83
+        }
+      ]
+    },
+    {
+      "channel_id": "UC-OZ_JxniKNRf7J5oYSib4g",
+      "title": "Inkonomics",
+      "handle": "@inkonomics1127",
+      "country": "HK",
+      "subscribers": 1030,
+      "video_count": 3,
+      "total_views": 27,
+      "oldest_upload": "2026-12-23T10:17:04Z",
+      "oldest_upload_days": 1,
+      "newest_upload": "2026-12-24T07:46:28Z",
+      "avg_duration_sec": 570,
+      "long_video_count": 3,
+      "shorts_count": 0,
+      "avg_views": 8,
+      "max_views": 15,
+      "outlier_score": 1.88,
+      "views_per_sub": 0.03,
+      "views_per_day": 27.0,
+      "est_rpm": 12.9,
+      "rpm_category": "Insurance & Claims",
+      "is_faceless": "likely",
+      "sub_niche": "ink-drawn household bill mechanism breakdowns",
+      "saturation_risk": "medium",
+      "ai_summary": "It turns opaque household bills into short ink-drawn explanations of the hidden mechanisms and who pays, offering a no-nonsense alternative to generic finance explainers.",
+      "seed_query": "force placed mortgage insurance trap",
+      "thumbnail": "https://yt3.ggpht.com/B8wkqiZUl2cIGDfvLX-TMDumIreyN3QZ85kTJBs9KbPxW-NdIEOEU0AkNC5f_7jwecZHS6rM9w=s88-c-k-c0x00ffffff-no-rj",
+      "first_discovered": "2026-12-24T15:39:21.243395+00:00",
+      "last_updated": "2026-12-24T15:39:21.243395+00:00",
+      "videos": [
+        {
+          "id": "biOEZs06umI",
+          "title": "Why Your Hospital Bill Is Fake",
+          "published_at": "2026-12-24T07:46:28Z",
+          "duration_sec": 554,
+          "views": 2
+        },
+        {
+          "id": "DumMKchbkOg",
+          "title": "Why Your Rent Never Goes Down",
+          "published_at": "2026-12-24T02:11:10Z",
+          "duration_sec": 542,
+          "views": 9
+        },
+        {
+          "id": "wFgGGvjxzb8",
+          "title": "Why Your Car Insurance Doubled",
+          "published_at": "2026-12-23T10:17:04Z",
+          "duration_sec": 614,
+          "views": 15
         }
       ]
     },
