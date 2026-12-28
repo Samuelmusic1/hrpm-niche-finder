@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T15:20:09.596739+00:00",
-  "last_run_quota_used": 8012,
-  "total_channels": 9,
+  "generated_at": "2026-12-28T18:58:01.565643+00:00",
+  "last_run_quota_used": 8010,
+  "total_channels": 10,
   "channels": [
     {
       "channel_id": "UCvR6UmS0o6IDsi4thBUdKig",
@@ -708,6 +708,94 @@
           "published_at": "2026-12-16T07:31:47Z",
           "duration_sec": 541,
           "views": 7198
+        }
+      ]
+    },
+    {
+      "channel_id": "UCMHutJiXUYahxdpRew_YzVA",
+      "title": "Giants Unbolted",
+      "handle": "@giantsunbolted",
+      "country": "JP",
+      "subscribers": 733,
+      "video_count": 8,
+      "total_views": 507182,
+      "oldest_upload": "2026-12-12T01:46:27Z",
+      "oldest_upload_days": 16,
+      "newest_upload": "2026-12-28T15:20:33Z",
+      "avg_duration_sec": 1017,
+      "long_video_count": 6,
+      "shorts_count": 0,
+      "avg_views": 83234,
+      "max_views": 285991,
+      "outlier_score": 3.44,
+      "views_per_sub": 691.93,
+      "views_per_day": 31698.9,
+      "est_rpm": 10.6,
+      "rpm_category": "Industrial, Energy & Logistics",
+      "is_faceless": "yes",
+      "sub_niche": "Deconstruction of massive marine and rail machinery",
+      "saturation_risk": "low",
+      "ai_summary": "By cutting open massive container ships, locomotives, and freighters in 3D, the channel reveals hidden mechanisms and sparks interest among engineering enthusiasts seeking undersea and land transport secrets.",
+      "seed_query": "why only two companies control",
+      "thumbnail": "https://yt3.ggpht.com/Uu9Tp7oOUs9F2FOJxQqCnBrTWURf8m7iDA_ZzVs0PuhRepuD8v7vZKtucTWQtG2Wfe_plpNWkXQ=s88-c-k-c0x00ffffff-no-rj",
+      "first_discovered": "2026-12-28T18:57:04.480320+00:00",
+      "last_updated": "2026-12-28T18:57:04.480320+00:00",
+      "videos": [
+        {
+          "id": "gtrFNl3YdaQ",
+          "title": "Why a Freight Train Can Bend Quarter-Mile Steel Rails Around Curves",
+          "published_at": "2026-12-28T15:20:33Z",
+          "duration_sec": 1021,
+          "views": 2111
+        },
+        {
+          "id": "p_iAhqJZN50",
+          "title": "This Ship Swallows 135 Freight Cars",
+          "published_at": "2026-12-26T14:30:34Z",
+          "duration_sec": 69,
+          "views": 7187
+        },
+        {
+          "id": "50gcURIwoww",
+          "title": "America's Biggest Railcar Has No Floor",
+          "published_at": "2026-12-25T14:30:12Z",
+          "duration_sec": 71,
+          "views": 2924
+        },
+        {
+          "id": "tzZOLdDYBY4",
+          "title": "Why a Ship Loaded With 135 Freight Cars Doesn't Tip Over",
+          "published_at": "2026-12-24T15:42:02Z",
+          "duration_sec": 1001,
+          "views": 22733
+        },
+        {
+          "id": "hnx6bGNKk_A",
+          "title": "Why America's Biggest Railcar Has No Floor",
+          "published_at": "2026-12-23T05:53:55Z",
+          "duration_sec": 1019,
+          "views": 25387
+        },
+        {
+          "id": "VOYrufCSfQo",
+          "title": "What Freight Trains Meet Halfway Through a 9-Mile Tunnel",
+          "published_at": "2026-12-18T11:00:05Z",
+          "duration_sec": 907,
+          "views": 132131
+        },
+        {
+          "id": "-VjUNkplN5I",
+          "title": "Why an 8-Mile Railroad Tunnel Needs a Giant Door",
+          "published_at": "2026-12-15T15:42:27Z",
+          "duration_sec": 1070,
+          "views": 285991
+        },
+        {
+          "id": "OWTyxGZAI8k",
+          "title": "What's Hidden Inside a 1,000-Foot Ship That Unloads Itself?",
+          "published_at": "2026-12-12T01:46:27Z",
+          "duration_sec": 1087,
+          "views": 31056
         }
       ]
     }
